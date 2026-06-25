@@ -1,0 +1,71 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    background-color: #726E75;
+    text-align: center;
+}
+
+.container{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap:1.5vmin;
+}
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border:none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.5);
+    font-size: 8vmin;
+    color: #B6A39E;
+}
+
+#resetButton{
+    height: 5vmin;
+    width: 23vmin;
+    border-radius: 1rem;
+    border:none;
+    font-weight: bold;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.5);
+    font-size: 3vmin;
+    color: whitesmoke;
+    margin-top: 2vmin;
+    cursor: pointer;
+    background-color: black;
+}
+
+#resetButton:hover{
+    background-color: #333;
+}
+
+.Winner{
+    font-size: 3vmin;
+    margin-top: 1vmin;
+    color: black;
+    font-style: italic;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+}
+
+#winner{
+    font-size: 3vmin;
+    margin-left: 0.5vmin;
+    padding: 0.5vmin 1vmin;
+    font-weight: bold;
+    color: black;
+}
